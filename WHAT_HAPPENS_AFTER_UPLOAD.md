@@ -234,7 +234,7 @@ headers: {
 ### **1. Deploy Backend to Render**
 ```
 Service: neuralmeet-backend
-Repo: bharathk2498/neuralmeet
+Repo: northleaf-studio/neuralmeet
 Root Directory: backend
 Build: npm install
 Start: npm start

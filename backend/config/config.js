@@ -4,7 +4,7 @@ const config = {
   nodeEnv: process.env.NODE_ENV || 'development',
   // Allow both local and production origins
   frontendUrl: process.env.NODE_ENV === 'production' 
-    ? (process.env.FRONTEND_URL || 'https://bharathk2498.github.io')
+    ? (process.env.FRONTEND_URL || 'https://northleaf-studio.github.io')
     : 'http://127.0.0.1:5500',
   apiBaseUrl: 'https://api.d-id.com',
   supabaseUrl: process.env.SUPABASE_URL,

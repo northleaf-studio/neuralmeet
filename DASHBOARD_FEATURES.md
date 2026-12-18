@@ -195,7 +195,7 @@ Table View with columns:
 ## Access Your Dashboard
 
 **Live URL:**
-https://bharathk2498.github.io/neuralmeet/dashboard.html
+https://northleaf-studio.github.io/neuralmeet/dashboard.html
 
 **Features Available:**
 - All 5 navigation pages functional

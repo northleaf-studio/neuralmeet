@@ -2,7 +2,7 @@
 
 ## **Current Status**
 
-✅ Frontend deployed: https://bharathk2498.github.io/neuralmeet/dashboard.html  
+✅ Frontend deployed: https://northleaf-studio.github.io/neuralmeet/dashboard.html  
 ⏸️ Backend configured but NOT deployed (intentional)  
 🔧 **MOCK MODE ENABLED** for UI testing
 
@@ -15,7 +15,7 @@
 **What's Mocked:** API responses simulate real backend behavior
 
 ### Test It Now:
-1. Visit: https://bharathk2498.github.io/neuralmeet/dashboard.html
+1. Visit: https://northleaf-studio.github.io/neuralmeet/dashboard.html
 2. Go to "AI Clone" page
 3. Upload audio + image files
 4. Fill communication style & decision-making fields
@@ -45,7 +45,7 @@ Commit this change to GitHub.
 
 #### A. Create Web Service on Render:
 ```
-Repository: bharathk2498/neuralmeet
+Repository: northleaf-studio/neuralmeet
 Branch: main
 Root Directory: backend
 Build Command: npm install
@@ -77,7 +77,7 @@ Should return:
 ```
 
 ### Step 4: Test Full Flow
-1. Visit: https://bharathk2498.github.io/neuralmeet/dashboard.html
+1. Visit: https://northleaf-studio.github.io/neuralmeet/dashboard.html
 2. Console should show:
    ```
    🚀 PRODUCTION MODE - Using backend at https://neuralmeet-backend.onrender.com
@@ -94,7 +94,7 @@ Should return:
 - Uses .env file for API keys
 
 ### Production (GitHub Pages + Render):
-- Frontend: https://bharathk2498.github.io
+- Frontend: https://northleaf-studio.github.io
 - Backend: https://neuralmeet-backend.onrender.com
 - CORS configured for GitHub Pages origin
 - API keys stored in Render env vars
@@ -106,7 +106,7 @@ Should return:
 ### If CORS errors after deploying:
 **Backend logs should show:**
 ```
-Frontend URL: https://bharathk2498.github.io
+Frontend URL: https://northleaf-studio.github.io
 ```
 
 If not, check Render env var `FRONTEND_URL` (optional - has default).
@@ -158,7 +158,7 @@ D-ID API (avatar generation)
 
 ### Check frontend status:
 ```bash
-open https://bharathk2498.github.io/neuralmeet/dashboard.html
+open https://northleaf-studio.github.io/neuralmeet/dashboard.html
 ```
 
 ### Check backend status (after deployment):

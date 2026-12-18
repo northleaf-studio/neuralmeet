@@ -378,7 +378,7 @@ Open Browser Console (F12 → Console)
 
 1. **Open Dashboard:**
    ```
-   https://bharathk2498.github.io/neuralmeet/dashboard.html
+   https://northleaf-studio.github.io/neuralmeet/dashboard.html
    ```
 
 2. **Open DevTools:**

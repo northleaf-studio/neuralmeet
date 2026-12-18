@@ -11,7 +11,7 @@
 
 ### Step 1: Run GitHub Actions Test
 
-**Go here:** https://github.com/bharathk2498/neuralmeet/actions/workflows/test-api-key.yml
+**Go here:** https://github.com/northleaf-studio/neuralmeet/actions/workflows/test-api-key.yml
 
 1. Click green **"Run workflow"** dropdown (top right)
 2. Click **"Run workflow"** button
@@ -79,7 +79,7 @@ Your backend is ready for deployment. Choose a platform:
 **Quick Deploy:**
 1. Go to: https://render.com
 2. Click **"New +"** → **"Web Service"**
-3. Connect GitHub: `bharathk2498/neuralmeet`
+3. Connect GitHub: `northleaf-studio/neuralmeet`
 4. Configure:
    - **Name:** `neuralmeet-backend`
    - **Environment:** Node
@@ -101,7 +101,7 @@ Your backend is ready for deployment. Choose a platform:
 
 1. Go to: https://railway.app
 2. **"Start a New Project"** → **"Deploy from GitHub"**
-3. Select: `bharathk2498/neuralmeet`
+3. Select: `northleaf-studio/neuralmeet`
 4. Settings:
    - **Root Directory:** `backend`
    - **Add Variable:** `DID_API_KEY` = your NEW key
@@ -168,7 +168,7 @@ curl -X POST http://localhost:3000/api/clone/create \
 **GitHub Actions failing:**
 ```bash
 # Verify secret exists
-# Go to: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+# Go to: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 # Check DID_API_KEY is listed
 
 # Re-run workflow
@@ -278,9 +278,9 @@ neuralmeet/
 - D-ID Support: support@d-id.com
 
 **GitHub:**
-- Repository: https://github.com/bharathk2498/neuralmeet
-- Issues: https://github.com/bharathk2498/neuralmeet/issues
-- Actions: https://github.com/bharathk2498/neuralmeet/actions
+- Repository: https://github.com/northleaf-studio/neuralmeet
+- Issues: https://github.com/northleaf-studio/neuralmeet/issues
+- Actions: https://github.com/northleaf-studio/neuralmeet/actions
 
 ## 🔐 Security Status
 

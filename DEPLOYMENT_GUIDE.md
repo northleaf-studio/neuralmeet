@@ -8,7 +8,7 @@ Your `DID_API_KEY` is securely stored in GitHub Secrets and ready to use.
 
 The backend test workflow runs automatically on every push. You can also trigger it manually:
 
-1. Go to: https://github.com/bharathk2498/neuralmeet/actions
+1. Go to: https://github.com/northleaf-studio/neuralmeet/actions
 2. Click "Test Backend with GitHub Secret"
 3. Click "Run workflow"
 4. Click "Run workflow" button
@@ -51,7 +51,7 @@ npm start
 
 1. Go to: https://render.com
 2. Click "New +" → "Web Service"
-3. Connect your GitHub: bharathk2498/neuralmeet
+3. Connect your GitHub: northleaf-studio/neuralmeet
 4. Configure:
    - Name: `neuralmeet-backend`
    - Environment: `Node`
@@ -72,7 +72,7 @@ npm start
 1. Go to: https://railway.app
 2. Click "Start a New Project"
 3. Select "Deploy from GitHub repo"
-4. Choose: bharathk2498/neuralmeet
+4. Choose: northleaf-studio/neuralmeet
 5. Configure:
    - Root Directory: `backend`
    - Add Variable: `DID_API_KEY` = your key
@@ -102,7 +102,7 @@ When prompted:
 
 **Run backend directly in browser:**
 
-1. Go to: https://github.com/bharathk2498/neuralmeet
+1. Go to: https://github.com/northleaf-studio/neuralmeet
 2. Click "Code" → "Codespaces" → "Create codespace"
 3. In terminal:
    ```bash
@@ -205,7 +205,7 @@ Your workflows automatically use the GitHub Secret:
 ### Check GitHub Actions
 
 View test results:
-https://github.com/bharathk2498/neuralmeet/actions
+https://github.com/northleaf-studio/neuralmeet/actions
 
 ### Check D-ID Usage
 
@@ -226,7 +226,7 @@ Deployments → Function Logs
 ## Troubleshooting
 
 **GitHub Actions failing:**
-- Check: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+- Check: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 - Verify `DID_API_KEY` exists
 - Regenerate key if needed
 

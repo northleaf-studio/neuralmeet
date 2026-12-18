@@ -10,7 +10,7 @@ Add Premium Suite navigation to your dashboard sidebar
 ## IMPLEMENTATION STEPS
 
 ### STEP 1: OPEN dashboard.html in GitHub editor
-Navigate to: https://github.com/bharathk2498/neuralmeet/edit/main/dashboard.html
+Navigate to: https://github.com/northleaf-studio/neuralmeet/edit/main/dashboard.html
 
 ### STEP 2: ADD CSS STYLES
 Find this block (around line 90):
@@ -62,7 +62,7 @@ Your dashboard sidebar will show:
 - Professional executive-level styling
 
 ## TESTING
-1. Visit: https://bharathk2498.github.io/neuralmeet/dashboard.html
+1. Visit: https://northleaf-studio.github.io/neuralmeet/dashboard.html
 2. Check sidebar for Premium Suite section
 3. Click each premium link to verify navigation
 4. Test hover effects and styling

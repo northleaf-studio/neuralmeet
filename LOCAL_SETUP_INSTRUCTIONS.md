@@ -33,7 +33,7 @@ FRONTEND_URL=http://localhost:3000
 
 For production deployments:
 
-1. Visit: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+1. Visit: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 2. Click "New repository secret"
 3. Name: `DID_API_KEY`
 4. Value: Your NEW regenerated key

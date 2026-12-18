@@ -55,7 +55,7 @@ FRONTEND_URL=http://localhost:3000
 
 ### 4. Update GitHub Secrets
 
-1. Go to: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+1. Go to: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 2. If `DID_API_KEY` exists, click edit
 3. If not, click **New repository secret**
 4. Value: Your NEW regenerated key
@@ -95,7 +95,7 @@ If you want to completely remove the key from history:
 ```bash
 # Use BFG Repo-Cleaner
 brew install bfg
-git clone --mirror https://github.com/bharathk2498/neuralmeet.git
+git clone --mirror https://github.com/northleaf-studio/neuralmeet.git
 bfg --replace-text passwords.txt neuralmeet.git
 cd neuralmeet.git
 git reflog expire --expire=now --all

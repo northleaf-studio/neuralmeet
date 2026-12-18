@@ -52,7 +52,7 @@ Body: {
 
 ### **3. VIEW YOUR SAVED CLONES** 📁
 
-**Go to:** `https://bharathk2498.github.io/neuralmeet/clones-gallery.html`
+**Go to:** `https://northleaf-studio.github.io/neuralmeet/clones-gallery.html`
 
 **You'll see:**
 - All your saved clones
@@ -164,7 +164,7 @@ Check Render logs for:
 
 ### **Step 2: Go to Clones Gallery**
 
-Open: `https://bharathk2498.github.io/neuralmeet/clones-gallery.html`
+Open: `https://northleaf-studio.github.io/neuralmeet/clones-gallery.html`
 
 **What you'll see:**
 - Empty state (no clones saved yet)
@@ -290,7 +290,7 @@ frontend/
 
 **Right Now (5 minutes):**
 1. Wait for Render deployment
-2. Go to: https://bharathk2498.github.io/neuralmeet/clones-gallery.html
+2. Go to: https://northleaf-studio.github.io/neuralmeet/clones-gallery.html
 3. See empty gallery
 4. Click "Create Your First Clone"
 5. Generate & save clone

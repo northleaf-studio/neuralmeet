@@ -14,7 +14,7 @@ const corsOptions = {
     if (!origin) return callback(null, true);
     
     const allowedOrigins = [
-      'https://bharathk2498.github.io',
+      'https://northleaf-studio.github.io',
       'http://127.0.0.1:5500',
       'http://localhost:5500',
       'http://localhost:3000',

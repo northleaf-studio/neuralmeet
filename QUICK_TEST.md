@@ -7,7 +7,7 @@ You just updated your GitHub Secret with a new API key. Let's verify it works.
 ## Step 1: Run GitHub Actions Test
 
 **Click this link:**  
-https://github.com/bharathk2498/neuralmeet/actions/workflows/test-api-key.yml
+https://github.com/northleaf-studio/neuralmeet/actions/workflows/test-api-key.yml
 
 **Then:**
 1. Click the green **"Run workflow"** dropdown button (top right)
@@ -59,7 +59,7 @@ Credits: {
 **Problem:** GitHub Secret not configured
 
 **Fix:**
-1. Go to: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+1. Go to: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 2. Verify `DID_API_KEY` exists in the list
 3. If missing, click **"New repository secret"**
 4. Name: `DID_API_KEY`
@@ -77,7 +77,7 @@ Credits: {
 3. Go to https://studio.d-id.com/account-settings
 4. Copy the API key again (click copy icon)
 5. Update GitHub Secret:
-   - https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+   - https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
    - Click on `DID_API_KEY`
    - Click **"Update secret"**
    - Paste the full key
@@ -125,7 +125,7 @@ If you're still having issues:
 
 1. Check [STATUS.md](STATUS.md) troubleshooting section
 2. Review [BACKEND_SETUP_GUIDE.md](BACKEND_SETUP_GUIDE.md)
-3. Open an issue: https://github.com/bharathk2498/neuralmeet/issues
+3. Open an issue: https://github.com/northleaf-studio/neuralmeet/issues
 
 ## What This Test Does
 

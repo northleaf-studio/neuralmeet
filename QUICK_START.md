@@ -12,7 +12,7 @@
 
 **For production deployments:**
 
-1. Go to: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+1. Go to: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 2. Click **New repository secret**
 3. Name: `DID_API_KEY`
 4. Value: Paste your NEW regenerated key

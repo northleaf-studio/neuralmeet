@@ -34,7 +34,7 @@ Go to your Render dashboard and set these environment variables:
 DID_API_KEY=YmhhcmF0aGs5MzM5QGdtYWlsLmNvbQ:zWYAra20UOvpw-tvt5mxm
 PORT=3000
 NODE_ENV=production
-FRONTEND_URL=https://bharathk2498.github.io
+FRONTEND_URL=https://northleaf-studio.github.io
 ```
 
 **How to set environment variables on Render:**
@@ -67,7 +67,7 @@ After setting environment variables, Render will automatically redeploy. Check:
 
 Once backend is healthy:
 
-1. Go to https://bharathk2498.github.io/neuralmeet/
+1. Go to https://northleaf-studio.github.io/neuralmeet/
 2. Login with your credentials
 3. Navigate to Dashboard
 4. Try creating a clone
@@ -105,7 +105,7 @@ curl https://neuralmeet.onrender.com/health
 
 ### Test CORS
 ```bash
-curl -H "Origin: https://bharathk2498.github.io" \
+curl -H "Origin: https://northleaf-studio.github.io" \
      -H "Access-Control-Request-Method: POST" \
      -H "Access-Control-Request-Headers: Content-Type" \
      -X OPTIONS \
@@ -124,7 +124,7 @@ curl https://neuralmeet.onrender.com/api/clone/credits
 | DID_API_KEY | D-ID API authentication | Your D-ID API key |
 | PORT | Server port (auto-set by Render) | 3000 |
 | NODE_ENV | Environment mode | production |
-| FRONTEND_URL | CORS origin | https://bharathk2498.github.io |
+| FRONTEND_URL | CORS origin | https://northleaf-studio.github.io |
 
 ## Success Indicators
 

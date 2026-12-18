@@ -9,7 +9,7 @@ Go to studio.d-id.com and regenerate your API key immediately. The key you share
 
 This keeps your key secure in production deployments.
 
-1. Navigate to: https://github.com/bharathk2498/neuralmeet/settings/secrets/actions
+1. Navigate to: https://github.com/northleaf-studio/neuralmeet/settings/secrets/actions
 2. Click **New repository secret**
 3. Name: `DID_API_KEY`
 4. Value: Your NEW D-ID API key after regeneration

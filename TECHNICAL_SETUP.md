@@ -268,7 +268,7 @@ A tool that takes meeting transcripts and generates:
 
 1. Clone Repository
    ```
-   git clone https://github.com/bharathk2498/neuralmeet.git
+   git clone https://github.com/northleaf-studio/neuralmeet.git
    cd neuralmeet
    ```
 

@@ -186,9 +186,9 @@ Customize email templates in Authentication → Email Templates:
 ### 6. Security Settings
 
 1. Go to Authentication → URL Configuration
-2. Add your site URL: `https://bharathk2498.github.io/neuralmeet`
+2. Add your site URL: `https://northleaf-studio.github.io/neuralmeet`
 3. Add redirect URLs:
-   - `https://bharathk2498.github.io/neuralmeet/dashboard.html`
+   - `https://northleaf-studio.github.io/neuralmeet/dashboard.html`
    - `http://localhost:8000/dashboard.html` (for local dev)
 
 ### 7. Storage Buckets (for file uploads)
@@ -258,4 +258,4 @@ SUPABASE_ANON_KEY=your-anon-key
 
 - Supabase Docs: https://supabase.com/docs
 - Discord: https://discord.supabase.com
-- GitHub Issues: https://github.com/bharathk2498/neuralmeet/issues
+- GitHub Issues: https://github.com/northleaf-studio/neuralmeet/issues
