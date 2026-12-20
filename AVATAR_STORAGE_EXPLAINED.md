@@ -136,14 +136,14 @@ avatar_display_settings
 ```
 Before:
 avatar_display_settings
-├── user_id: bharath
+├── user_id: demo-user
 └── avatar_training_id: business-avatar-id
 
 User clicks "Set Active" on Casual avatar
 
 After:
 avatar_display_settings
-├── user_id: bharath
+├── user_id: demo-user
 └── avatar_training_id: casual-avatar-id ← Changed!
 
 Now: Casual avatar will attend meetings
@@ -186,7 +186,7 @@ Now: Casual avatar will attend meetings
 ### Get All User's Avatars
 ```sql
 SELECT * FROM avatar_training
-WHERE user_id = 'bharath-user-id'
+WHERE user_id = 'demo-user-id'
 ORDER BY created_at DESC;
 ```
 
@@ -196,7 +196,7 @@ SELECT at.*
 FROM avatar_training at
 JOIN avatar_display_settings ads 
   ON at.id = ads.avatar_training_id
-WHERE ads.user_id = 'bharath-user-id';
+WHERE ads.user_id = 'demo-user-id';
 ```
 
 ### Set New Active Avatar
@@ -205,7 +205,7 @@ INSERT INTO avatar_display_settings (
     user_id, 
     avatar_training_id
 ) VALUES (
-    'bharath-user-id',
+    'demo-user-id',
     'new-avatar-id'
 ) 
 ON CONFLICT (user_id) 
@@ -216,7 +216,7 @@ DO UPDATE SET
 
 ## Real-World Example
 
-**User: Bharath**
+**User: Alex (example)**
 
 Creates 3 avatars over time:
 

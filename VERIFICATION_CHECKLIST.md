@@ -194,7 +194,7 @@ All features must pass verification before Render deployment.
 ### **8. Settings Page** ✓
 
 #### **Test: Account Settings**
-- [ ] See "Full Name" field with "Bharath Kumar"
+- [ ] See "Full Name" field with your name
 - [ ] See "Email Address" field with email
 - [ ] Edit name field
 - [ ] See "Time Zone" dropdown
@@ -312,7 +312,7 @@ Open Browser Console (F12 → Console)
 ## **📋 Verification Report**
 
 ### **Date:** __________
-### **Tester:** Bharath Kumar
+### **Tester:** __________
 
 | Category | Feature | Status | Notes |
 |----------|---------|--------|-------|
